@@ -48,7 +48,7 @@ the response printed; the command it shows, at the end.
   command)`, run as a terminal runs a command; the answer mapped to the
   page's input and drawn (`draw`).
 - **The navigation, a drop-down each** (the team, 2026-11-20): the
-  mrepo, the install's mrepos as Splectral's server knows them, a tree,
+  mrepo, the install's mrepos as SPLectral's server knows them, a tree,
   each to its top; then a level a keyword, `docs › haiccing › base-docs-hdlc › validation`,
   each level's choices its parent's own `info/get` answer's below (no
   index of its own that can drift: the navigation is the command line's
