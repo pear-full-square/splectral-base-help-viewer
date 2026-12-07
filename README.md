@@ -1,10 +1,10 @@
 # splectral-base-help-viewer
 
-The help viewer, a Splectral component on its own: one page showing a help info request's answer.
+The help viewer, a SPLectral component on its own: one page showing a help info request's answer.
 
-A component is an mrepo with Splectral's side laid on top: its package
-in its folder, `splectral/`, beside a Splectral inbox and outbox linked
-with the Splectral server and nothing else. This is the program on that
+A component is an mrepo with SPLectral's side laid on top: its package
+in its folder, `splectral/`, beside a SPLectral inbox and outbox linked
+with the SPLectral server and nothing else. This is the program on that
 side and everything it does. Offered by
 `splectral/base-component-help-viewer`.
 
